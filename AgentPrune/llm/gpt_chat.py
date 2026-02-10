@@ -5,6 +5,7 @@ from typing import Dict, Any
 from dotenv import load_dotenv
 import os
 from openai import OpenAI, AsyncOpenAI
+from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
 
 from AgentPrune.llm.format import Message
 from AgentPrune.llm.price import cost_count
@@ -20,14 +21,26 @@ MINE_BASE_URL = os.getenv('BASE_URL')
 MINE_API_KEY = os.getenv('API_KEY')
 
 
-@retry(wait=wait_random_exponential(max=300), stop=stop_after_attempt(3))
-async def achat(
-    model: str,
-    msg: List[Dict],):
-    client = AsyncOpenAI(base_url = MINE_BASE_URL, api_key = MINE_API_KEY,)
-    chat_completion = await client.chat.completions.create(messages = msg,model = model,)
-    response = chat_completion.choices[0].message.content
-    return response
+import asyncio
+import async_timeout
+from openai import AsyncOpenAI
+
+@retry(wait=wait_random_exponential(max=100), stop=stop_after_attempt(3))
+async def achat(model: str, msg: List[Dict],):
+    api_kwargs = dict(api_key = MINE_API_KEY, base_url = MINE_BASE_URL)
+    aclient = AsyncOpenAI(**api_kwargs)
+    try:
+        async with async_timeout.timeout(1000):
+            completion = await aclient.chat.completions.create(model=model,messages=msg)
+        response_message = completion.choices[0].message.content
+        
+        if isinstance(response_message, str):
+            prompt = "".join([item['content'] for item in msg])
+            cost_count(prompt, response_message, model)
+            return response_message
+
+    except Exception as e:
+        raise RuntimeError(f"Failed to complete the async chat request: {e}")
     
 
 @LLMRegistry.register('GPTChat')
@@ -35,7 +48,6 @@ class GPTChat(LLM):
 
     def __init__(self, model_name: str):
         self.model_name = model_name
-
     async def agen(
         self,
         messages: List[Message],

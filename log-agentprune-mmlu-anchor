@@ -1,0 +1,84 @@
+[LLMRegistry] loading HF backbone once: Qwen/Qwen3-4B-Instruct-2507:3
+MMLU-Pro split=dev, num_samples=500
+MMLU-Pro split=val, num_samples=300
+Iter 0 --------------------------------------------------------------------------------
+{'task': '"A friend of yours says, “Every time I plan a vacation, there\'s always a crisis at home or work so that I can\'t go."" Assuming that this is not really true, your friend\'s statement best illustrates which of the following?"\nOption A: illusory correlation\nOption B: base rate fallacy\nOption C: cognitive dissonance\nOption D: anchoring bias\nOption E: availability heuristic\nOption F: fundamental attribution bias\nOption G: hindsight bias\nOption H: self-serving bias\nOption I: psychological reactance\nOption J: confirmation bias\n'}
+correct answer:A
+raw_answers: (['A<|im_end|>'],)
+answers: ['A']
+Batch time 859.998
+utilities: [1.0]
+Iter 1 --------------------------------------------------------------------------------
+{'task': 'Under which of the following situations would bootstrapping be preferred to pure simulation?\n\ni) If it is desired that the distributional properties of the data in the experiment\n\nare the same as those of some actual data\n\n\nii) If it is desired that the distributional properties of the data in the experiment\n\nare known exactly\n\n\niii) If the distributional properties of the actual data are unknown\n\n\niv) If the sample of actual data available is very small\nOption A: (i) and (ii) only\nOption B: (ii) and (iii) only\nOption C: (i) and (iii) only\nOption D: (i) and (iv) only\nOption E: (ii) and (iv) only\nOption F: (iii) and (iv) only\nOption G: (i), (ii), (iii), and (iv)\nOption H: (i), (iii), and (iv) only\nOption I: (ii), (iii), and (iv) only\nOption J: (i), (ii), and (iv) only\n'}
+correct answer:C
+raw_answers: (['H<|im_end|>'],)
+answers: ['H']
+Batch time 652.220
+utilities: [0.0]
+Iter 2 --------------------------------------------------------------------------------
+{'task': "In modern societies, social status is typically measured by a person's:\nOption A: physical strength\nOption B: height\nOption C: musical ability\nOption D: knowledge of current events\nOption E: age\nOption F: number of social media followers\nOption G: income\nOption H: number of pets owned\nOption I: verbal fluency\nOption J: occupation\n"}
+correct answer:J
+raw_answers: (['J<|im_end|>'],)
+answers: ['J']
+Batch time 953.859
+utilities: [1.0]
+Iter 3 --------------------------------------------------------------------------------
+{'task': 'A particle of mass $1.0 \\mathrm{~g}$ is released near the surface of the Earth, where the acceleration of free fall is $g=8.91 \\mathrm{~m} \\mathrm{~s}^{-2}$. What will be its kinetic energy after  $1.0 \\mathrm{~s}$. Ignore air resistance?\nOption A: 36 $\\mathrm{~mJ}$\nOption B: 30 $\\mathrm{~mJ}$\nOption C: 54 $\\mathrm{~mJ}$\nOption D: 24 $\\mathrm{~mJ}$\nOption E: 18 $\\mathrm{~mJ}$\nOption F: 72 $\\mathrm{~mJ}$\nOption G: 9 $\\mathrm{~mJ}$\nOption H: 48 $\\mathrm{~mJ}$\nOption I: 60 $\\mathrm{~mJ}$\nOption J: 12 $\\mathrm{~mJ}$\n'}
+correct answer:H
+raw_answers: (['A<|im_end|>'],)
+answers: ['A']
+Batch time 1078.685
+utilities: [0.0]
+Iter 4 --------------------------------------------------------------------------------
+{'task': 'Including the bottom how many sides are on a square-based pyramid?\nOption A: two\nOption B: seven\nOption C: six\nOption D: twelve\nOption E: four\nOption F: nine\nOption G: five\nOption H: three\nOption I: eight\nOption J: ten\n'}
+correct answer:G
+raw_answers: (['I<|im_end|>'],)
+answers: ['I']
+Batch time 956.062
+utilities: [0.0]
+Iter 5 --------------------------------------------------------------------------------
+{'task': 'Which of the following karyotypes is diagnostic of Down syndrome\nOption A: 45,XY,rob,(13;21)(q10;q10)\nOption B: 47,XY,+13\nOption C: 48,XY,+13,+21\nOption D: 44,XX,rob,(14;21)(q10;q10)\nOption E: 46,XX,der(14;21)(q10;q10)pat+21\nOption F: 46,XX,t(2;3)(q21;q12)\nOption G: 46,XY,t(2;3)(q21;q12)\nOption H: 47,XX,+21\nOption I: 46,XY,der(13;21)(q10;q10)pat+21\nOption J: 45,XX,rob,(14;21)(q10;q10)\n'}
+correct answer:E
+raw_answers: (['H<|im_end|>'],)
+answers: ['H']
+Batch time 990.156
+utilities: [0.0]
+Iter 6 --------------------------------------------------------------------------------
+{'task': 'Two substances A and B have the same 0.132-atm vapor press-ure at 15°C, but A has a heat of vaporization of 25,000 (J / mole), whereas B, 35,000 (J / mole). What will be the respective normal boiling points?\nOption A: 70.78°C for A and 75.56°C for B\nOption B: 90.78°C for A and 81.56°C for B\nOption C: 80.78°C for A and 66.56°C for B\nOption D: 94.78°C for A and 71.56°C for B\nOption E: 99.78°C for A and 56.56°C for B\nOption F: 84.78°C for A and 61.56°C for B\nOption G: 78.78°C for A and 65.56°C for B\nOption H: 74.78°C for A and 51.56°C for B\nOption I: 95.78°C for A and 60.56°C for B\nOption J: 89.78°C for A and 76.56°C for B\n'}
+correct answer:F
+raw_answers: (['F<|im_end|>'],)
+answers: ['F']
+Batch time 1012.491
+utilities: [1.0]
+Iter 7 --------------------------------------------------------------------------------
+{'task': 'According to Hume, morality is ultimately based on:\nOption A: cultural norms.\nOption B: social agreements.\nOption C: reason.\nOption D: personal beliefs.\nOption E: individual experiences.\nOption F: scientific facts.\nOption G: God’s commands.\nOption H: self-interest.\nOption I: sympathy.\nOption J: emotional responses.\n'}
+correct answer:I
+raw_answers: (['I<|im_end|>'],)
+answers: ['I']
+Batch time 904.807
+utilities: [1.0]
+Iter 8 --------------------------------------------------------------------------------
+{'task': 'The dielectric constant of gaseous SO_2 is 1.00993 at 273 K and 1.00569 at 373 K, at P = 1 atm. Calculate the dipole moment of SO_2. Assume ideal gas behavior.\nOption A: 1.88 D\nOption B: 1.63 D\nOption C: 1.30 D\nOption D: 1.45 D\nOption E: 0.97 D\nOption F: 1.75 D\nOption G: 1.92 D\nOption H: 2.15 D\nOption I: 2.05 D\nOption J: 1.20 D\n'}
+correct answer:B
+raw_answers: (['B<|im_end|>'],)
+answers: ['B']
+Batch time 1122.676
+utilities: [1.0]
+Iter 9 --------------------------------------------------------------------------------
+{'task': "Mr. Frankel wants to borrow $2,000 from November 16 for 143 days. The interest rate is 6%. What would the difference in the interest charge amount to if the bank used exact interest instead of bankers' interest?\nOption A: $2.00\nOption B: $0.25\nOption C: $1.50\nOption D: $1.32\nOption E: $3.30\nOption F: $0.50\nOption G: $0.99\nOption H: $.66\nOption I: $1.98\nOption J: $2.64\n"}
+correct answer:H
+raw_answers: (['H<|im_end|>'],)
+answers: ['H']
+Batch time 960.501
+utilities: [1.0]
+Iter 10 --------------------------------------------------------------------------------
+{'task': 'The base of a solid is a circular disk with radius 3 . Find the volume of the solid if parallel cross-sections perpendicular to the base are isosceles right triangles with hypotenuse lying along the base.\nOption A: 18\nOption B: 36\nOption C: 54\nOption D: 45\nOption E: 81\nOption F: 90\nOption G: 27\nOption H: 24\nOption I: 60\nOption J: 72\n'}
+correct answer:B
+raw_answers: (['C<|im_end|>'],)
+answers: ['C']
+Batch time 1004.600
+utilities: [0.0]
+Iter 11 --------------------------------------------------------------------------------
+{'task': "Besides their function in locomotion and support, bones also serve several other important functions. What are they?\nOption A: Bones help in digestion\nOption B: Bones regulate body temperature by acting as thermal insulators.\nOption C: Bones are involved in the filtration and excretion of waste products.\nOption D: Bones aid in vision\nOption E: Bones are responsible for the synthesis of vitamin C.\nOption F: Bones contain the majority of the body's muscle attachment sites for movement.\nOption G: Bones are used for blood storage\nOption H: Bones are important for mineral storage, particularly calcium and phosphorus, and are the site of production for lymphocyte precursor cells and red blood cells.\nOption I: Bones provide protection for all internal organs.\nOption J: Bones produce hormones that control blood sugar levels.\n"}
+correct answer:H
+raw_answers: 

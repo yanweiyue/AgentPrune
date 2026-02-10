@@ -6,7 +6,7 @@ from AgentPrune.llm.format import Message
 
 class LLM(ABC):
     DEFAULT_MAX_TOKENS = 1000
-    DEFAULT_TEMPERATURE = 0.2
+    DEFAULT_TEMPERATURE = 0.7 # 0.2 before
     DEFUALT_NUM_COMPLETIONS = 1
 
     @abstractmethod
